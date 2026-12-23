@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-## Hello!I'm a FullStack developer with MEAN & AWS Stack 👋
+## Hello! I'm a FullStack developer with MEAN & AWS Stack 👋
 
 **Tools:**  
 - 🅰️ Angular  
